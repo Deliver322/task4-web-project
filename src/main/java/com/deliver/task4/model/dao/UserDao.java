@@ -10,6 +10,7 @@ public interface UserDao{
     List<User> findUsers() throws WebException;
     Optional<User> findUserById(int id) throws WebException;
     Optional<User> findUserByUsername(String username) throws WebException;
+    Optional<User> findUserByLogin(String login) throws WebException;
     boolean updateUser(User user) throws WebException;
-    boolean createUser(int id) throws WebException;
+    boolean createUser(User user) throws WebException;
 }
